@@ -1,0 +1,16 @@
+.list {
+  width: 220px;
+  overflow-y: auto;
+  padding: 10px;
+  border-right: 1px solid #ccc;
+  background-color: #f9f9f9;
+}
+.slideItem {
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+.slideName {
+  font-size: 12px;
+  text-align: center;
+  margin-top: 4px;
+}

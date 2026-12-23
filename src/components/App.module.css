@@ -1,0 +1,15 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  font-family: sans-serif;
+}
+.main {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+.emptyState {
+  flex: 1;
+  padding: 20px;
+}

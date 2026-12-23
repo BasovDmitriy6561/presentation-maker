@@ -1,0 +1,11 @@
+.slide {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px solid #ccc;
+  overflow: hidden;
+  background-color: #fff;
+}
+.slideActive {
+  border: 3px solid #3498db;
+}

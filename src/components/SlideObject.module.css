@@ -1,0 +1,11 @@
+.textObject {
+  width: 100%; height: 100%; overflow: hidden; white-space: pre-wrap;
+  cursor: text; 
+}
+.imageObject {
+  width: 100%;
+  height: 100%;
+  object-fit: fill; 
+  pointer-events: none; 
+  user-select: none;
+}

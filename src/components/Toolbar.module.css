@@ -1,0 +1,16 @@
+.toolbar {
+  padding: 10px 20px;
+  border-bottom: 1px solid #ccc;
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  background-color: #fff;
+}
+.titleInput {
+  width: 250px;
+}
+
+.historyButtons {
+  display: flex;
+  gap: 10px;
+}
